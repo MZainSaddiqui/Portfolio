@@ -4,6 +4,13 @@ Live: https://mzainsaddiqui.github.io/Portfolio/
 
 Personal portfolio for Muhammad Zain Siddiqui — BS Data Science student at Emerson University, Multan (CGPA 3.40/4.00, expected graduation 2028).
 
+## Projects
+9 projects in total, with a working React filter (All / Machine Learning / Web Development / Programming / In Progress):
+- 4 Machine Learning — Iris Classification, Housing Price Prediction, Telco Customer Churn Prediction, Sentiment Analysis on Reviews
+- 3 Web Development — CodeAlpha ASP.NET Core 8 Web APIs (Job Board Platform, Restaurant Management System, Event Registration System), with Entity Framework Core and Docker
+- 1 Programming — Multiple Linear Regression in C#
+- 1 In Progress — AutoML Predictive Analytics Platform
+
 ## Tech used
 - HTML — `index.html`
 - CSS — `css/style.css`
